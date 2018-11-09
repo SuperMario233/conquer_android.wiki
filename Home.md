@@ -1,6 +1,5 @@
 Welcome to the conquer_android wiki!
 # 数据库设计
-使用的地址开头均为：http://47.94.19.15/phpmyadmin
 ## 用户数据库
 ID 账户（邮箱） 密码 分组 昵称
 ## 贡献值数据库
