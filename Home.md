@@ -49,8 +49,8 @@ ID 地点 贡献值（总和） 分组 时间
 返回：
 {
 'status':'0' 0:成功
-'score':'' 'new'/'update'
-'rank':''  'new'/'update'
+'score':'' 'new'/'update' #score表内容是新的上传还是已经有上传过
+'rank':''  'new'/'update' #rank表内容是新的上传还是已经有上传过
 }
 ### 查询地图
 地址：/score/highestgroup.php
