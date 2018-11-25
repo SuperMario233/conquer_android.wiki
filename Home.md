@@ -60,7 +60,9 @@ ID 地点 贡献值（总和） 分组 时间
 {}
 返回：
 {
-[{'location':'','group':'','totalscore':'','updatetime':''},{}]
+        'result': [{'loaction':'', 'group':'', 'totalscore':'': '', 'updatetime':''},{}]
+	相同的分数全部返回
+	'status':'' 0
 }
 ### 特定地点排名：
 地址：/score/localranklist.php
@@ -69,5 +71,6 @@ ID 地点 贡献值（总和） 分组 时间
 }
 返回
 {
-[{'group':'','score':''},{'':''}]
+	'result': [{'group':'','score':''},{'':''}]
+	'status':'' 0, 1错误，没有给location
 }
