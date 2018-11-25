@@ -36,9 +36,12 @@ ID 地点 贡献值（总和） 分组 时间
 'userid':''
 'group':''
 'nickname':''
+'token': session_id
 }
 
 ## 贡献值接口：
+所有操作都需要传递'token':"string"
+没有token返回3,token错误或者登录状态消失返回4
 ### 上传贡献值：
 地址：/score/updatescore.php
 {
