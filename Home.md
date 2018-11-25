@@ -48,6 +48,7 @@ ID 地点 贡献值（总和） 分组 时间
 'userid':''
 'location':''
 'group':''
+'score':''
 }
 返回：
 {
