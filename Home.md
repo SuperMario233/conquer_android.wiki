@@ -10,13 +10,13 @@ ID 地点 贡献值（总和） 分组 时间
 # 接口规范
 ## 用户接口
 ### 注册：
-地址：/user/signup.php
-{
-'account':邮箱
-'password':
-'group':
-'nickname':
-}
+地址：/user/signup.php  
+{  
+'account':邮箱  
+'password':  
+'group':  
+'nickname':  
+}  
 返回：
 {
 'status':'0' 0:成功 1：已经注册
