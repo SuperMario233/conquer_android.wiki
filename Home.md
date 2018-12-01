@@ -18,19 +18,17 @@ ID 地点 贡献值（总和） 分组 时间
 }
 返回
 {
-	'token':注册邮箱时需要认证的session id
+'token':注册邮箱时需要认证的session id
 
 	'response':如果成功，返回邮件发送信息状态码
 
 	'ErrorCode':如果失败，返回失败原因，具体失败代码，查看[阿里云邮件推送参数](https://help.aliyun.com/document_detail/29444.html?spm=a2c4g.11186623.4.1.7ea11605qrNo3a)网站返回参数，第一栏对应ErrorCode，第二栏对应getErrorMessage
 
 	'getErrorMessage':如果失败，返回失败详细信息
-
 }
 ### 注册：
 地址：/user/signup.php  
 {
-
 	'token':邮箱验证返回的seesion值
 
 	'vcode':邮箱验证之后的验证码
@@ -42,7 +40,6 @@ ID 地点 贡献值（总和） 分组 时间
 	'group':''字符串
 
 	'nickname':''字符串
-
 }
 返回:
 {
