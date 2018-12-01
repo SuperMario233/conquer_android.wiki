@@ -9,33 +9,49 @@ ID 地点 贡献值（总和） 分组 时间
 
 # 接口规范
 ## 用户接口
-邮箱验证：在注册之前得先验证
+###邮箱验证：在注册之前得先验证
 /user/mail.php
 {
+
 'account':只能是北大邮箱账号，只要@前面的字符串，不能输入@pku.edu.cn
+
 }
 返回
 {
 	'token':注册邮箱时需要认证的session id
+
 	'response':如果成功，返回邮件发送信息状态码
+
 	'ErrorCode':如果失败，返回失败原因，具体失败代码，查看[阿里云邮件推送参数](https://help.aliyun.com/document_detail/29444.html?spm=a2c4g.11186623.4.1.7ea11605qrNo3a)网站返回参数，第一栏对应ErrorCode，第二栏对应getErrorMessage
-	'getErrorMessage':如果失败，返回失败详细
+
+	'getErrorMessage':如果失败，返回失败详细信息
+
 }
 ### 注册：
 地址：/user/signup.php  
 {
+
 	'token':邮箱验证返回的seesion值
+
 	'vcode':邮箱验证之后的验证码
+
 	'account':''手机号（字符串）
+
 	'password':''字符串
+
 	'group':''字符串
+
 	'nickname':''字符串
+
 }
 返回:
 {
+
 	'status':'0'				
          0:成功 1:已注册 3:没有token 4:没有发送过验证码vcode 5:验证码错误，或者与账号不匹配
-	'error':''					错误信息
+
+	'error':''错误信息
+
 }
   
 ### 登录：  
