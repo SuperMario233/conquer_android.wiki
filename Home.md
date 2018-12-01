@@ -10,10 +10,12 @@ ID 地点 贡献值（总和） 分组 时间
 # 接口规范
 ## 用户接口
 ###邮箱验证：在注册之前得先验证
+
 /user/mail.php
 {
-	'account':只能是北大邮箱账号，只要@前面的字符串，不能输入@pku.edu.cn
+'account':只能是北大邮箱账号，只要@前面的字符串，不能输入@pku.edu.cn
 }
+
 返回
 {
 	'token':注册邮箱时需要认证的session id
@@ -22,6 +24,7 @@ ID 地点 贡献值（总和） 分组 时间
 	'getErrorMessage':如果失败，返回失败详细
 }
 ### 注册：
+
 地址：/user/signup.php  
 {
 	'token':邮箱验证返回的seesion值
@@ -31,6 +34,7 @@ ID 地点 贡献值（总和） 分组 时间
 	'group':''字符串
 	'nickname':''字符串
 }
+
 返回:
 {
 	'status':'0'				
