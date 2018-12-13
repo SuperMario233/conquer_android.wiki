@@ -81,11 +81,8 @@ ID 地点 贡献值（总和） 分组 时间
 ### 上传贡献值：  
 地址：/score/updatescore.php  
 {  
-'userid':''  
-'location':''  
-'group':''  
-'score':''  
-'nickname':''
+'location':''   
+'score':''
 }  
 返回：  
 {  
@@ -112,3 +109,14 @@ ID 地点 贡献值（总和） 分组 时间
 	'result': [{'group':'','score':''},{'':''}]  
 	'status':'' 0, 1错误，没有给location  
 }  
+
+### 当天总排行:/score/dailyrank.php
+{
+	
+}
+
+返回：
+{
+	'result': [{'group':'','score':''},{'':''}]
+	'status':'' 0
+}
