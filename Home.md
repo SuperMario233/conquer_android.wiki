@@ -85,6 +85,7 @@ ID 地点 贡献值（总和） 分组 时间
 'location':''  
 'group':''  
 'score':''  
+'nickname':''
 }  
 返回：  
 {  
