@@ -120,3 +120,24 @@ ID 地点 贡献值（总和） 分组 时间
 	'result': [{'group':'','score':''},{'':''}]
 	'status':'' 0
 }
+
+## 信息接口
+所有操作都需要传递'token':"string"
+没有token返回3,token错误或者登录状态消失返回4
+
+### 上传信息:/info/updateinfo.php
+{
+	'message':''string 100char
+}
+{
+	'status':'' 0
+}
+
+### 得到信息:/info/getinfo.php
+{
+	'mygroup':''
+}
+{
+	'result': [{'nickname':'','message':''},{'':''}]
+	'status':'' 0
+}
