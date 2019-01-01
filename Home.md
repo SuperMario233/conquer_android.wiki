@@ -117,7 +117,7 @@ ID 地点 贡献值（总和） 分组 时间
 
 返回：
 {
-	'result': [{'group':'','score':''},{'':''}]
+	'result': [{'nickname':'','totalscore':''},{'':''}]
 	'status':'' 0
 }
 
